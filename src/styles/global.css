@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #ffffff;
+  --color-primary: #141414;
+  --color-secondary: #737373;
+  --color-surface: #f4f4f4;
+  --color-border: #d9d9d9;
+
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Noto Sans JP", sans-serif;
+
+  --container-width: 1280px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
