@@ -1,0 +1,40 @@
+
+---
+import '../styles/global.css';
+
+const siteName = "SOUND GARDEN.";
+const subtitle = "音楽で、つながる。";
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+    <title>SOUND GARDEN</title>
+  </head>
+
+  <body>
+    <main class="flex min-h-screen flex-col items-center
+                 justify-center bg-[#141414] px-6 text-white">
+
+      <p class="mb-4 text-sm tracking-widest text-gray-400">
+        TOYO UNIVERSITY / WIND ENSEMBLE
+      </p>
+
+      <h1 class="text-center text-5xl font-bold md:text-8xl">
+        {siteName}
+      </h1>
+
+      <p class="mt-6 text-lg">
+        {subtitle}
+      </p>
+
+      <div class="mt-12 border border-gray-600 px-6 py-4">
+        Astro Development Environment
+      </div>
+
+    </main>
+  </body>
+</html>
